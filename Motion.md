@@ -1,0 +1,1 @@
+The Motion class simplifies the updating and determining which animation to render when a sprite moves in a given direction. 
