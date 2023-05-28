@@ -32,12 +32,12 @@ Most Animation classes take the duration of each frame and a TextureRegion. An a
 Within your code, you will call the update() and draw() methods in the Game loops.
 
 * Construction of a LoopAnimation
-* loopAnimation1 = new LoopAnimation(0.1f, textureRegions1[0], 3);
+  * loopAnimation1 = new LoopAnimation(0.1f, textureRegions1[0], 3);
 
 * Within the Game loop
 * Update the Animation sequence.
-* loopAnimation1.update(deltaTime);
+  * loopAnimation1.update(deltaTime);
 
 * Render the Animation.
-* loopAnimation1.draw(batch, 10, 100);
+  * loopAnimation1.draw(batch, 10, 100);
 
