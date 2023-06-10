@@ -1,5 +1,18 @@
+# BaseGame
+This extends the Game object from LibGdx. Creating the SpriteBatch and OrthographicCamera for 2D game development.
+* public void create()
+  * This overridden method creates the SpriteBatch and OrthographicCamera objects
+* public void dispose()
+  * This overridden method calls the dispose method of the SpriteBatch and parent.
+* public void render()
+  * This overridden method calls the ScreenUtils' clear method and sets the SpriteBatch's projection matrix, then the parent's render() method.
+* public void resize(int width, int height)
+  * This overridden method calls the parent's resize method and also updates the camera, calling setToOrtho() with the new width and height.
+* public void setScreen(Screen screen)
+  * This overridden method sets the SpriteBatch into the screen and calls the parent's method.
+
 # BaseScreen
-This implements the Screen object form LibGdx. It creates the Background Color and a Map storing loaded images so they may be disposed of correctly. It also holds the SpriteBatch object for rendering.
+This implements the Screen object from LibGdx. It creates the Background Color and a Map storing loaded images so they may be disposed of correctly. It also holds the SpriteBatch object for rendering.
 * public void dispose()
   * This overridden method will loop through all the loaded images and call their dispose method.
 * public Texture getTexture(String fileName)
