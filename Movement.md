@@ -1,0 +1,44 @@
+# Movement
+The Movement class simplifies handling inputs or instructions and determines a direction for an Actor (Sprite).
+
+The motion interface has the following methods.
+* float getDirection()
+  * returns the direction of the movement in degrees (0 to 360)
+* float getCurrentSpeed()
+  * Returns the current speed of the Movement.
+* void handleCollision(SpriteUpdate spriteUpdate, BoundingBox other)
+  * Handle the collision between the Sprite and a BoundBox.
+* void update(float deltaTime, SpriteUpdate spriteUpdate)
+  * This method takes the delta time since the last update and a SpriteUpdate. It determines the movement since the last update and allows setting the update amounts to the SpriteUpdate. The amount of the movement is also returned through the getXUpdate() and getYUpdate().
+* void reset()
+  * Reset the Movement to its original state.
+* void setSpeed(float speed)
+  * Set the speed, as in pixels per second.
+
+# BaseMovement
+The BaseMovement holds attributes common to Movement class. Has: xUpdate, yUpdate, direction, speed. It implements the following methods.
+* float getDirection()
+* float getCurrentSpeed()
+* 
+* void reset()
+* void setSpeed(float speed)
+* protected void calculateMagnitudesByDirection(float direction, float updateSpeed)
+  * Calculates the X and Y update values based on the direction and updateSpeed. The updateSpeed is number of pixels per second. If the updateSpeed is zero it does not calculate magnitudes, setting those to zero.
+
+# Direction
+This is a utility class for getting aiding with Directions. It contains constants for 16 cardinal directions, and the following static method.
+* float getDirection(double originX, double originY, double destinX, double destinY)
+  * Takes two points and finds the direction from the original to the destination.
+* float nearest4thDirection(float degree)
+  * Converts any degree into one of the four Cardinal directions
+* float nearest8thDirection(float degree)
+  * Converts any degree into one of the eight Cardinal directions
+* float convertTo360Degrees(float degree)
+  * Take a degree and ensures that it is between zero and 360.
+
+# Movement classes
+## NoMovement
+This class has no action, but it does have direction.
+## SingleMovement
+This class performs a single directional movement, not stopping.
+
