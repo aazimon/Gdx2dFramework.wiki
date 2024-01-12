@@ -1,7 +1,7 @@
 # Animation
 The Animation classes are used for rendering images to the screen in a consistent way by encapsulating the difference in concrete implementations.
 
-The Animation interface has eight methods.
+The Animation interface has the following methods.
 * void addEffects(Effects effect)
   * adds Animation Effects that can change values over time, such as Color and Translucency. Multiple Effects of the same type will override each other.
 * void draw(SpriteBatch batch, float x, float y)
