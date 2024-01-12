@@ -33,6 +33,17 @@ The motion interface has method similar to Animation.
   * determines the index to use the current Animation based on the direction passed in.
   * updates the current Animation using the current index.
 
+# BaseMotion
+The BaseMotion holds common attributes that are shared by all classes: Animation array and currentIndex (for direction). It implements:
+  * addEffects(). Adds the effect to the child Animations
+  * getAnimation(), returns the animation from the array
+  * getHeight() and getWidth() returns values from currentIndex Animation.
+  * reset() calls reset on all Animations
+  * setColor() calls all the Animations setColor()
+  * setSize() calls all the Animations setSize()
+  * setSound() calls all the Animations setSound()
+  * setTranslucency() calls all the Animations setTranslucency()
+
 # Motion classes
 ## SingleMotion
 This class will render a single Animation, no matter what direction the sprite is moving in.
