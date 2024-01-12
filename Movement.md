@@ -7,7 +7,7 @@ The motion interface has the following methods.
 * float getCurrentSpeed()
   * Returns the current speed of the Movement.
 * void handleCollision(SpriteUpdate spriteUpdate, BoundingBox other)
-  * Handle the collision between the Sprite and a BoundBox.
+  * Handle the collision between the Sprite and a BoundingBox. All Sprites have BoundingBoxes
 * void update(float deltaTime, SpriteUpdate spriteUpdate)
   * This method takes the delta time since the last update and a SpriteUpdate. It determines the movement since the last update and allows setting the update amounts to the SpriteUpdate. The amount of the movement is also returned through the getXUpdate() and getYUpdate().
 * void reset()
@@ -23,7 +23,7 @@ The BaseMovement holds attributes common to Movement class. Has: xUpdate, yUpdat
 * void reset()
 * void setSpeed(float speed)
 * protected void calculateMagnitudesByDirection(float direction, float updateSpeed)
-  * Calculates the X and Y update values based on the direction and updateSpeed. The updateSpeed is number of pixels per second. If the updateSpeed is zero it does not calculate magnitudes, setting those to zero.
+  * Calculates the X and Y update values based on the direction and updateSpeed. The updateSpeed is the number of pixels per second. If the updateSpeed is zero it does not calculate magnitudes, setting those to zero.
 
 # Direction
 This is a utility class for getting aiding with Directions. It contains constants for 16 cardinal directions, and the following static method.
@@ -34,11 +34,18 @@ This is a utility class for getting aiding with Directions. It contains constant
 * float nearest8thDirection(float degree)
   * Converts any degree into one of the eight Cardinal directions
 * float convertTo360Degrees(float degree)
-  * Take a degree and ensures that it is between zero and 360.
+  * Take a degree and ensure that it is between zero and 360.
 
 # Movement classes
 ## NoMovement
 This class has no action, but it does have direction.
 ## SingleMovement
 This class performs a single directional movement, not stopping.
-
+## TwoKeyMovement
+This class takes two key codes and performs a movement in two opposing directions. Either Vertical or Horizontal.
+## FourKeyMovement
+This class takes four key codes and performs a movement in the four cardinal directions (north, south, east and west)
+## MouseMovement
+This class takes a mouse code and, upon a click, moves an Actor to that location via a straight line.
+## ScriptMovement
+This class takes ScriptActions and performs movement based on the script.
