@@ -1,7 +1,7 @@
 # Motion
 The Motion class simplifies the updating and determining which animation to render when a sprite moves in a given direction. It uses an Animation array and an index for rendering and updated the current Animation.
 
-The motion interface has method similar to Animation.
+The motion interface has the following method, which is similar to Animation.
 
 * void addEffects(Effects effect);
   * adds Effects to the underlying Animations.
