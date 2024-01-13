@@ -1,6 +1,7 @@
 # Motion
 The Motion class simplifies the updating and determining which animation to render when a sprite moves in a given direction. It uses an Animation array and an index for rendering and updated the current Animation.
 
+# interface Motion
 The motion interface has the following methods, which is similar to Animation.
 
 * void addEffects(Effects effect);
@@ -33,7 +34,7 @@ The motion interface has the following methods, which is similar to Animation.
   * determines the index to use the current Animation based on the direction passed in.
   * updates the current Animation using the current index.
 
-# BaseMotion
+# abstract class BaseMotion implements Motion
 The BaseMotion holds common attributes that are shared by all classes: Animation array and currentIndex (for direction). It implements:
   * addEffects(). Adds the effect to the child Animations
   * getAnimation(), returns the animation from the array
@@ -45,13 +46,13 @@ The BaseMotion holds common attributes that are shared by all classes: Animation
   * setTranslucency() calls all the Animations setTranslucency()
 
 # Motion classes
-## SingleMotion
+## class SingleMotion extends BaseMotion
 This class will render a single Animation, no matter what direction the sprite is moving in.
-## TwoWayMotion
+## class TwoWayMotion extends BaseMotion
 This class will determine if the sprite is moving in one of two directions. This Motion could render either up and down directions or right and left directions.
-## FourWayMotion
+## class FourWayMotion extends BaseMotion
 This class will determine if the sprite is moving in one of four Cardinal directions. It will take the direction and determine the closest of the four directions of North, East, South or West.
-## EightWayMotion
+## class EightWayMotion extends BaseMotion
 This class will determine if the sprite is moving in one of eight Cardinal directions. It will take the direction and determine the closest of the eight directions of North, North East, East, South East, South, South West, West or North West.
 
 # How to use
