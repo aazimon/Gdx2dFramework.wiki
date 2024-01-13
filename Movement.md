@@ -56,3 +56,22 @@ This class takes ScriptActions and performs movement based on the script. This M
     * this cause the current action to stop and proceed to the next action.
   * void reset()
     * Resets the ScriptMovement to its initial state so that it could start over.
+
+# How to use
+There are some convenience constructors that will create LoopAnimations when a Texture, tile size, and frame duration are passed in. Another constructor will also take the indices to use in creating the LoopAnimations.
+
+Construction
+
+    twoKeyMovement = new TwoKeyMovement(Input.Keys.RIGHT, Input.Keys.LEFT, 2.5f, true);
+    movement = new MouseMovement(Input.Buttons.LEFT, 1f);
+
+Within the Game Loop
+
+    Update the Movement
+        twoKeyMovement.update(deltaTime, this); // Where this is the Actor class.
+
+ScriptMovement usage
+
+    ScriptMovement movement = new ScriptMovement(new ChangeSpeedAction(0.8f, Direction.NORTH, 3f));
+    movement.addAction(new TimeMoveAction(Direction.EAST, .8f, 4f));
+    movement.addAction(new WaitAction(1f, Direction.SOUTH));
