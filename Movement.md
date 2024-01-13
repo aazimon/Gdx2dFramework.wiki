@@ -49,3 +49,9 @@ This class takes four key codes and performs a movement in the four cardinal dir
 This class takes a mouse code and, upon a click, moves an Actor to that location via a straight line.
 ## ScriptMovement
 This class takes ScriptActions and performs movement based on the script. This Movement stores a List of ScriptAction, playing them in sequence until all are done. The handleCollision() method will stop movement on a collision but will retry to move until it completes the action.
+  * void goToAction(int newIndex)
+    * Sets the newIndex as the currentIndex and sets up that action. If the index is greater then the size of the array an IllegalArgumentException will be thrown. If the newIndex is set to zero or outside the number of ScriptActions, this will throw an IllegalArgumentException.
+  * void nextAction()
+    * this cause the current action to stop and proceed to the next action.
+  * void reset()
+    * Resets the ScriptMovement to its initial state so that it could start over.
