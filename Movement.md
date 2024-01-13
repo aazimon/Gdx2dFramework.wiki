@@ -1,6 +1,7 @@
 # Movement
 The Movement class simplifies handling inputs or instructions and determines a direction for an Actor (Sprite).
 
+# interface Movement
 The motion interface has the following methods.
 * float getDirection()
   * returns the direction of the movement in degrees (0 to 360)
@@ -15,7 +16,7 @@ The motion interface has the following methods.
 * void setSpeed(float speed)
   * Set the speed, as in pixels per second.
 
-# BaseMovement
+# abstract class BaseMovement implements Movement
 The BaseMovement holds attributes common to Movement class. Has: xUpdate, yUpdate, direction, speed. It implements the following methods.
 * float getDirection()
 * float getCurrentSpeed()
@@ -25,7 +26,7 @@ The BaseMovement holds attributes common to Movement class. Has: xUpdate, yUpdat
 * protected void calculateMagnitudesByDirection(float direction, float updateSpeed)
   * Calculates the X and Y update values based on the direction and updateSpeed. The updateSpeed is the number of pixels per second. If the updateSpeed is zero it does not calculate magnitudes, setting those to zero.
 
-# Direction
+# class Direction
 This is a utility class for getting aiding with Directions. It contains constants for 16 cardinal directions, and the following static method.
 * float getDirection(double originX, double originY, double destinX, double destinY)
   * Takes two points and finds the direction from the original to the destination.
@@ -37,17 +38,17 @@ This is a utility class for getting aiding with Directions. It contains constant
   * Take a degree and ensure that it is between zero and 360.
 
 # Movement classes
-## NoMovement
+## class NoMovement implements Movement
 This class has no action, but it does have direction.
-## SingleMovement
+## class SingleMovement extends BaseMovement
 This class performs a single directional movement, not stopping.
-## TwoKeyMovement
+## class TwoKeyMovement extends BaseMovement
 This class takes two key codes and performs a movement in two opposing directions. Either Vertical or Horizontal.
-## FourKeyMovement
+## class FourKeyMovement extends BaseMovement
 This class takes four key codes and performs a movement in the four cardinal directions (north, south, east and west)
-## MouseMovement
+## class MouseMovement extends BaseMovement
 This class takes a mouse code and, upon a click, moves an Actor to that location via a straight line.
-## ScriptMovement
+## class ScriptMovement implements Movement
 This class takes ScriptActions and performs movement based on the script. This Movement stores a List of ScriptAction, playing them in sequence until all are done. The handleCollision() method will stop movement on a collision but will retry to move until it completes the action.
   * void goToAction(int newIndex)
     * Sets the newIndex as the currentIndex and sets up that action. If the index is greater then the size of the array an IllegalArgumentException will be thrown. If the newIndex is set to zero or outside the number of ScriptActions, this will throw an IllegalArgumentException.
