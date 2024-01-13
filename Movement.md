@@ -48,4 +48,4 @@ This class takes four key codes and performs a movement in the four cardinal dir
 ## MouseMovement
 This class takes a mouse code and, upon a click, moves an Actor to that location via a straight line.
 ## ScriptMovement
-This class takes ScriptActions and performs movement based on the script.
+This class takes ScriptActions and performs movement based on the script. This Movement stores a List of ScriptAction, playing them in sequence until all are done. The handleCollision() method will stop movement on a collision but will retry to move until it completes the action.
