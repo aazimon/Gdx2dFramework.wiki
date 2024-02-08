@@ -8,3 +8,6 @@ https://github.com/aazimon/Gdx2dFramework/wiki/Animations
 https://github.com/aazimon/Gdx2dFramework/wiki/Motion
 # Movement
 https://github.com/aazimon/Gdx2dFramework/wiki/Movement
+## Script Actions
+https://github.com/aazimon/Gdx2dFramework/wiki/ScriptAction
+# Sprites
