@@ -12,3 +12,5 @@ https://github.com/aazimon/Gdx2dFramework/wiki/Movement
 https://github.com/aazimon/Gdx2dFramework/wiki/ScriptAction
 # Sprites
 https://github.com/aazimon/Gdx2dFramework/wiki/Sprites
+# Screens
+https://github.com/aazimon/Gdx2dFramework/wiki/Basic-Game-and-Screens
