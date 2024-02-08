@@ -45,8 +45,8 @@ This sprite is an object that does not move on the Game screen (It has no Moveme
 # class Actor extends Sprite
 This sprite is an object that moves on the Game screen. It has a Movement, a moving Motion and a still Motion.
 
-# abstract class ActorFactory<T extends Actor>
-This is a base class for creating multiple Actors on a screen.
+# abstract class ActorFactory<T extends ForgedActor>
+This is a base class for creating multiple Actors on a screen. The ForgedActor extends the Actor class.
 
 # How to use
 Constructor
