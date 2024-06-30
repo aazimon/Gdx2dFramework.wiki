@@ -4,7 +4,7 @@ Information for the packages are listed below.
 
 # Animation
 https://github.com/aazimon/Gdx2dFramework/wiki/Animations
-# Effect
+## Effect
 https://github.com/aazimon/Gdx2dFramework/wiki/Effects
 # Motion
 https://github.com/aazimon/Gdx2dFramework/wiki/Motion
