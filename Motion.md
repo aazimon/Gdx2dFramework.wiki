@@ -46,14 +46,15 @@ The BaseMotion holds common attributes that are shared by all classes: Animation
   * setTranslucency() calls all the Animations setTranslucency()
 
 # Motion classes
-## class SingleMotion extends BaseMotion
+These classes extend the BaseMotion.
+## SingleMotion
 This class will render a single Animation, no matter what direction the sprite is moving in.
-## class TwoWayMotion extends BaseMotion
+## TwoWayMotion
 This class will determine if the sprite is moving in one of two directions. This Motion could render either up and down directions or right and left directions.
-## class FourWayMotion extends BaseMotion
-This class will determine if the sprite is moving in one of four Cardinal directions. It will take the direction and determine the closest of the four directions of North, East, South or West.
-## class EightWayMotion extends BaseMotion
-This class will determine if the sprite is moving in one of eight Cardinal directions. It will take the direction and determine the closest of the eight directions of North, North East, East, South East, South, South West, West or North West.
+## FourWayMotion
+This class will determine if the sprite is moving in one of four Cardinal directions. It will take the direction and determine the closest of the four directions: North, East, South, or West.
+## EightWayMotion
+This class will determine if the sprite is moving in one of eight Cardinal directions. It will take the direction and determine the closest of the eight directions of North, North East, East, South East, South, South West, West, or North West.
 
 # How to use
 There are some convenience constructors that will create LoopAnimations when a Texture, tile size, and frame duration are passed in. Another constructor will also take the indices to use in creating the LoopAnimations.
