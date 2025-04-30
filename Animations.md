@@ -42,20 +42,20 @@ The BaseAnimation holds common attributes that are shared by all classes. It imp
 * Effects that are applied to the images
 
 # Animation classes
+## BlockAnimation
+This class creates a block (rectangle) of a solid color.
+## BounceAnimation
+This class is for a sequence of images that bounce back and forth continuously. It can also bounce a set number of times, each duration being one bounce. For example, a bounce of one will go through the sequence forward once.
+## LayeredAnimation
+This class takes Animation classes and adds them to a list for updating and rendering. The first Animation added will be at the bottom, and additional Animations will be rendered on top of it.
+## LoopAnimation
+This class is for a sequence of images that loops continuously. It can also loop a set number of times.
+## RandomAnimation
+This class is for a sequence of images that randomly display an image continuously. It can also randomly display images a set number of times. The number of images is based on the length of the total duration.
 ## StaticAnimation
 This class is for a single image.
 ## StaticRegionAnimation
-This class is like the StaticAnimation, but it uses a single cell from a TextureRegion.
-## BlockAnimation
-This class creates a block (rectangle) of a solid color.
-## LoopAnimation
-This class is for a sequence of images that loops continuously. It can also loop a set number of times.
-## BounceAnimation
-This class is for a sequence of images that bounces back and forth continuously. It can also bounce a set number of times, each duration being one bounce. For example, a bounce of one will go through the sequence forward once.
-## RandomAnimation
-This class is for a sequence of images that randomly displays an image continuously. It can also randomly display images a set number of times. The number of images is based on the length of the total duration.
-## LayeredAnimation
-This class takes Animations classes and adds them to a list, for updating and rendering. The first Animation added will be at the bottom and additional Animations will render on top of them.
+This class is like the StaticAnimation but uses a single cell from a TextureRegion.
 
 # How to use
 Most Animation classes take the duration of each frame and a TextureRegion. An alternate constructor also takes the number of "loops."
