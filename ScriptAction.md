@@ -27,20 +27,20 @@ Methods in the ScriptAction
 
 # ScriptAction classes
 ## abstract class AbstractDestinationAction<T> extends ScriptAction
-This base class is for actions that move from one location to a specific destination action. It has code to insure it reaches the goal destination and not go over.
-## class DestinationAction extends AbstractDestinationAction<Integer>
-This class extends the AbstractDestinationAction, to move from the current location to a set destination. This class can have multiple locations to move to.
-## class RandomDestinationAction extends AbstractDestinationAction<Supplier<Integer>>
-This class extends the AbstractDestinationAction, to move from the current location to a random destination, base on the Supplier passed in. This class can have multiple locations to move to.
-## class ChangeSpeedAction extends ScriptAction
+This base class is for actions that move from one location to a specific destination. It has code to ensure it reaches the goal destination and does not go beyond. The several other ScriptActions classes extend this class.
+## DestinationAction
+This class extends the AbstractDestinationAction, to move from the current location to a set destination. This class can have multiple locations to move to. It is parameterized with an Integer.
+## RandomDestinationAction
+This class extends the AbstractDestinationAction to move from the current location to a random destination, based on the Supplier passed in. This class can have multiple locations to move to. It is parameterized with a Supplier<Integer>.
+## ChangeSpeedAction
 This class accelerates or decelerates over a duration.
-## class EasingAction extends ScriptAction
-This class accelerates or decelerates over a duration, but eases into the destination, or eases out of the start location.
-## class TimeMoveAction extends ScriptAction
+## EasingAction
+This class accelerates or decelerates over a duration, but eases into the destination or eases out of the start location.
+## TimeMoveAction
 This class moves the script for a set duration and speed, without guaranteeing its stopping point.
-## class WaitAction extends ScriptAction
-This class makes the Actor to wait for the set duration. It can also change the direction.
-## class GoToAction extends ScriptAction
-This class has the parent ScriptMovement and calls the parent's gotToAction() passing in the action to start next. The updateChild() method does nothing.
-## class MoveAction extends ScriptAction
+## WaitAction
+This class makes the Actor wait for the set duration. It can also change the direction.
+## GoToAction
+This class has the parent ScriptMovement and calls the parent's gotToAction(), passing in the action to start next. The updateChild() method does nothing.
+## MoveAction
 This class will move at the speed and direction passed in, without stopping.
