@@ -6,6 +6,8 @@ Information for the packages are listed below.
 https://github.com/aazimon/Gdx2dFramework/wiki/Animations
 ## Effect
 https://github.com/aazimon/Gdx2dFramework/wiki/Effects
+# Background
+https://github.com/aazimon/Gdx2dFramework/wiki/Background
 # Motion
 https://github.com/aazimon/Gdx2dFramework/wiki/Motion
 # Movement
