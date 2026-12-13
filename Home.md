@@ -10,6 +10,8 @@ https://github.com/aazimon/Gdx2dFramework/wiki/Effects
 https://github.com/aazimon/Gdx2dFramework/wiki/Background
 # Component
 https://github.com/aazimon/Gdx2dFramework/wiki/Component
+# Input
+https://github.com/aazimon/Gdx2dFramework/wiki/Input
 # Motion
 https://github.com/aazimon/Gdx2dFramework/wiki/Motion
 # Movement
