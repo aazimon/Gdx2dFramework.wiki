@@ -24,3 +24,5 @@ https://github.com/aazimon/Gdx2dFramework/wiki/Sprites
 https://github.com/aazimon/Gdx2dFramework/wiki/Basic-Game-and-Screens
 ## Screens and Maps
 https://github.com/aazimon/Gdx2dFramework/wiki/Screen-and-Maps
+## Game State
+https://github.com/aazimon/Gdx2dFramework/wiki/Game-State
