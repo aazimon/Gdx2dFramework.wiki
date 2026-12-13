@@ -8,6 +8,8 @@ https://github.com/aazimon/Gdx2dFramework/wiki/Animations
 https://github.com/aazimon/Gdx2dFramework/wiki/Effects
 # Background
 https://github.com/aazimon/Gdx2dFramework/wiki/Background
+# Component
+https://github.com/aazimon/Gdx2dFramework/wiki/Component
 # Motion
 https://github.com/aazimon/Gdx2dFramework/wiki/Motion
 # Movement
